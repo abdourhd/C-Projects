@@ -100,7 +100,7 @@ quiz.exe
 
 ---
 
-### Example
+### Application Preview
 
 ```text
 ===== Quiz Game =====
@@ -152,7 +152,7 @@ This project is useful for practicing several fundamental C concepts:
 
 ## Future Improvements
 
-Possible features to add:
+Potential features to implement in future versions:
 
 - [x] Add more questions
 - [x] Randomize questions

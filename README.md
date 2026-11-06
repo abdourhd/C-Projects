@@ -60,10 +60,10 @@ Projects designed to practice the fundamentals of C.
 | 09  | Password Generator     | Strings, randomization             |
 | 10  | Digital Clock          | Time functions, loops              |
 | 11  | Simple Banking Program | Functions, structures              |
-| 12  | Temperature Converter  | Functions, arithmetic              |
+| 12  | Dice Simulator         | Functions, arithmetic              |
 | 13  | Hangman                | Strings, arrays, game logic        |
 | 14  | Simple Text Statistics | Strings, loops, file handling      |
-| 15  | Currency Converter     | Functions, arithmetic              |
+| 15  | Stopwatch / Timer      | Functions, arithmetic              |
 
 ### Recommended Skills
 
@@ -277,10 +277,10 @@ This repository is built to progressively develop my C programming skills.
 - [ ] Password Generator
 - [ ] Digital Clock
 - [ ] Simple Banking Program
-- [ ] Temperature Converter
+- [ ] Dice Simulator
 - [ ] Hangman
 - [ ] Simple Text Statistics
-- [ ] Currency Converter
+- [ ] Stopwatch / Timer
 
 ## Medium Projects
 

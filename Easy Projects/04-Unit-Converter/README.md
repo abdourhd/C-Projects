@@ -208,7 +208,7 @@ converter.exe
 
 ---
 
-## Example
+## Application Preview
 
 ```text
 =============================
@@ -274,7 +274,7 @@ This project is useful for practicing several fundamental C concepts:
 
 ## Future Improvements
 
-Possible features to add:
+Potential features to implement in future versions:
 
 - [x] Add more length conversions
 - [x] Add area conversions

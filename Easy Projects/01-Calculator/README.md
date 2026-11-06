@@ -66,7 +66,7 @@ calculator.exe
 
 ---
 
-## Example
+## Application Preview
 
 ```text
 ========================
@@ -95,6 +95,8 @@ Result: 15
 ---
 
 ## Future Improvements
+
+Potential features to implement in future versions:
 
 - [x] Add more mathematical operations
 - [ ] Add scientific calculations

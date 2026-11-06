@@ -88,7 +88,7 @@ numguess.exe
 
 ---
 
-## Example
+## Application Preview
 
 ```text
 === Number Guessing Game ===
@@ -142,7 +142,7 @@ This project helps practice:
 
 ## Future Improvements
 
-I can make the projects more advanced by adding:
+Potential features to implement in future versions:
 
 - [x] Limited number of attempts
 - [x] Score system
