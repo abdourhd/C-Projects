@@ -15,10 +15,18 @@ C-Projects/
 │   ├── 01-Calculator/
 │   ├── 02-Number-Guessing-Game/
 │   ├── 03-Quiz-Game/
-│   ├── 04-Contact-Book/
-│   ├── 05-Unit-Converter/
+│   ├── 04-Unit-Converter/
+│   ├── 05-Contact-Book/
 │   ├── 06-Tic-Tac-Toe/
-│   └── ...
+│   ├── 07-Rock-Paper-Scissors/
+│   ├── 08-To-Do-List/
+│   ├── 09-Password-Generator/
+│   ├── 10-Digital-Clock/
+│   ├── 11-Simple-Banking-Program/
+│   ├── 12-Dice-Simulator/
+│   ├── 13-Hangman/
+│   ├── 14-Simple-Text-Statistic/
+│   └── 15-Stopwatch-Timer/
 │
 ├── Medium Projects/
 │   ├── 01-Student-Management-System/
@@ -27,7 +35,15 @@ C-Projects/
 │   ├── 04-Text-File-Analyzer/
 │   ├── 05-Password-Manager/
 │   ├── 06-File-Compression/
-│   └── ...
+│   ├── 07-File-Explorer/
+│   ├── 08-File-Compression-Tool/
+│   ├── 09-Sudoku-Solver/
+│   ├── 10-Maze-Generator-Solver/
+│   ├── 11-Command-Line-Calendar/
+│   ├── 12-Expense-Tracker/
+│   ├── 13-CPU-cheduling-Simulator/
+│   ├── 14-Expression-Evaluator/
+│   └── 15-Custom-Data-Structures-Library/
 │
 └── Hard Projects/
     ├── 01-Mini-Shell/
@@ -36,12 +52,20 @@ C-Projects/
     ├── 04-Database-Engine/
     ├── 05-Chat-Application/
     ├── 06-Text-Editor/
-    └── ...
+    ├── 07-Multithreaded-Web-Server/
+    ├── 08-Unix-like-File-System/
+    ├── 09-Virtual-Machine/
+    ├── 10-Compiler/
+    ├── 11-Programming-Language-Interpreter/
+    ├── 12-TCP-IP-Network-Tool/
+    ├── 13-Operating-System-Kernel/
+    ├── 14-Process-Manager/
+    └── 15-Distributed-Key-Value-Store/
 ```
 
 ---
 
-# 🟢 Easy Projects
+## 🟢 Easy Projects
 
 Projects designed to practice the fundamentals of C.
 
@@ -65,7 +89,7 @@ Projects designed to practice the fundamentals of C.
 | 14  | Simple Text Statistics | Strings, loops, file handling      |
 | 15  | Stopwatch / Timer      | Functions, arithmetic              |
 
-### Recommended Skills
+### Skills to Develop
 
 - Variables
 - Data types
@@ -81,7 +105,7 @@ Projects designed to practice the fundamentals of C.
 
 ---
 
-# 🟡 Medium Projects
+## 🟡 Medium Projects
 
 Projects that require combining multiple C concepts and writing larger programs.
 
@@ -105,7 +129,7 @@ Projects that require combining multiple C concepts and writing larger programs.
 | 14  | Expression Evaluator           | Stacks, parsing, recursion            |
 | 15  | Custom Data Structures Library | Linked lists, stacks, queues, trees   |
 
-### Recommended Skills
+### Skills to Develop
 
 - Pointers
 - Dynamic memory allocation
@@ -125,7 +149,7 @@ Projects that require combining multiple C concepts and writing larger programs.
 
 ---
 
-# 🔴 Hard Projects
+## 🔴 Hard Projects
 
 Advanced projects focused on **systems programming, networking, memory management, and complex algorithms**.
 
@@ -149,7 +173,7 @@ Advanced projects focused on **systems programming, networking, memory managemen
 | 14  | Process Manager                  | Processes, signals, system calls         |
 | 15  | Distributed Key-Value Store      | Networking, concurrency, persistence     |
 
-### Recommended Skills
+### Skills to Develop
 
 - Advanced pointers
 - Memory management
@@ -171,53 +195,21 @@ Advanced projects focused on **systems programming, networking, memory managemen
 
 ---
 
-# Difficulty Progression
+## Technologies & Tools
 
-```text
-                    C PROJECTS
-                        │
-          ┌─────────────┴─────────────┐
-          │                           │
-       EASY                        MEDIUM
-          │                           │
-   Fundamentals                Data Structures
-   Functions                   Dynamic Memory
-   Arrays                      File I/O
-   Strings                     Algorithms
-   Structures                  Recursion
-          │                           │
-          └─────────────┬─────────────┘
-                        │
-                       HARD
-                        │
-              System Programming
-                  Networking
-                  Processes
-                  Threads
-               Memory Management
-                File Systems
-                  Compilers
-```
+| Category        | Technologies |
+| --------------- | ------------ |
+| Language        | C            |
+| Compiler        | GCC          |
+| Build Systems   | Make, CMake  |
+| Debugging       | GDB          |
+| Version Control | Git, GitHub  |
+
+Additional technologies and libraries may be introduced depending on project requirements.
 
 ---
 
-# Tools
-
-The projects in this repository primarily use:
-
-- **C**
-- GCC
-- GDB
-- Make
-- CMake
-- Git & GitHub
-- Linux / WSL
-
-Some projects may use additional libraries or Linux-specific APIs.
-
----
-
-# Project Structure
+## Standard Project Structure
 
 Each project will generally follow a structure similar to:
 
@@ -243,11 +235,7 @@ Small projects may use a simpler structure.
 
 ---
 
-# Goals
-
-This repository is built to progressively develop my C programming skills.
-
-### Main goals:
+## Repository Goals
 
 - Master the C language.
 - Understand pointers and memory management.
@@ -262,15 +250,15 @@ This repository is built to progressively develop my C programming skills.
 
 ---
 
-# Progress
+## Progress
 
-## Easy Projects
+### Easy Projects
 
 - [x] Calculator
 - [x] Number Guessing Game
 - [x] Quiz Game
 - [x] Unit Converter
-- [ ] Contact Book
+- [x] Contact Book
 - [ ] Tic-Tac-Toe
 - [ ] Rock Paper Scissors
 - [ ] To-Do List
@@ -282,7 +270,7 @@ This repository is built to progressively develop my C programming skills.
 - [ ] Simple Text Statistics
 - [ ] Stopwatch / Timer
 
-## Medium Projects
+### Medium Projects
 
 - [ ] Student Management System
 - [ ] Bank Management System
@@ -300,7 +288,7 @@ This repository is built to progressively develop my C programming skills.
 - [ ] Expression Evaluator
 - [ ] Custom Data Structures Library
 
-## Hard Projects
+### Hard Projects
 
 - [ ] Mini Shell
 - [ ] HTTP Server
@@ -320,25 +308,25 @@ This repository is built to progressively develop my C programming skills.
 
 ---
 
-# Learning Approach
+## Learning Philosophy
 
-Projects are organized from **Easy → Medium → Hard**.
+The projects are organized by difficulty from **Easy → Medium → Hard**, but the goal is not simply to complete them.
 
-The difficulty is not based only on the amount of code required. It also considers:
+Each project should help me learn something new, solve problems independently, and apply programming concepts in practical situations.
 
-- Number of concepts involved
-- Algorithmic complexity
-- Memory management
-- System-level interaction
-- Networking
-- Project architecture
-- Debugging difficulty
+I aim to focus on:
 
-The objective is to complete projects progressively rather than jumping directly into advanced systems programming.
+- Writing clean and readable code.
+- Following good programming practices.
+- Using appropriate data structures and algorithms.
+- Organizing code into reusable components.
+- Documenting projects properly.
+- Testing and debugging applications.
+- Continuously improving previous implementations.
 
 ---
 
-# License
+## License
 
 This repository is primarily intended for **educational and portfolio purposes**.
 

@@ -29,18 +29,18 @@ A command-line Contact Book application developed in **C** that allows users to 
 ## Project Structure
 
 ```text
-Contact-Book/
+05-Contact-Book/
 │
 ├── include/
 │   ├── contact.h
-│   ├── file.h
-│   └── menu.h
+│   ├── files.h
+│   └── util.h
 │
 ├── src/
 │   ├── main.c
 │   ├── contact.c
-│   ├── file.c
-│   └── menu.c
+│   ├── files.c
+│   └── util.c
 │
 ├── data/
 │   └── contacts.dat
@@ -56,7 +56,7 @@ Contact-Book/
 Using GCC:
 
 ```bash
-gcc src/main.c src/contact.c src/file.c src/menu.c -Iinclude -o contact
+gcc -Wall -Wextra -std=c11 -Iinclude src/*.c -o ContactBook
 ```
 
 ---
@@ -66,13 +66,13 @@ gcc src/main.c src/contact.c src/file.c src/menu.c -Iinclude -o contact
 ### Windows
 
 ```bash
-contact.exe
+ContactBook.exe
 ```
 
 ### Linux / macOS
 
 ```bash
-./contact
+./ContactBook
 ```
 
 ---
